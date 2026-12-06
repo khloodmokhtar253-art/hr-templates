@@ -26,9 +26,9 @@ Three longer packs are sold separately as PDFs, in English.
 
 [Onboarding Pack](https://ko-fi.com/s/c6f25ee110), $9: preboarding checklist, day one agenda, first week, 30-day plan, probation review, manager check-ins.
 
-[Core HR Policies Pack](https://ko-fi.com/s/a4ddba3729), $15: leave, attendance and hours, and performance review policies, with the forms.
+[Core HR Policies Pack](https://ko-fi.com/s/b430a3de81), $15: leave, attendance and hours, and performance review policies, with the forms.
 
-[Starter Bundle](https://ko-fi.com/s/b430a3de81), $29: all three packs.
+[Starter Bundle](https://ko-fi.com/s/a4ddba3729), $29: all three packs.
 
 The free template in this repository stays free.
 
