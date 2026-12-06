@@ -18,6 +18,20 @@ Free, ready-to-use HR templates by Kholoud Mokhtar. Copy one, adapt it to your t
 
 Next up: a phone-screen script, an onboarding checklist, and a one-page performance review form.
 
+## Fuller packs
+
+Three longer packs are sold separately as PDFs, in English.
+
+[Hiring Pack](https://ko-fi.com/s/0850d49280), $12: role brief, phone screen script, four interview kits, scorecard and decision, candidate messages.
+
+[Onboarding Pack](https://ko-fi.com/s/c6f25ee110), $9: preboarding checklist, day one agenda, first week, 30-day plan, probation review, manager check-ins.
+
+[Core HR Policies Pack](https://ko-fi.com/s/a4ddba3729), $15: leave, attendance and hours, and performance review policies, with the forms.
+
+[Starter Bundle](https://ko-fi.com/s/b430a3de81), $29: all three packs.
+
+The free template in this repository stays free.
+
 ## License
 
 Free to use and adapt under [Creative Commons Attribution 4.0 International](LICENSE). If you reuse a template, credit Kholoud Mokhtar and link back to this repository.
