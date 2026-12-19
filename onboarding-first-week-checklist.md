@@ -89,6 +89,6 @@ Put the dates in the calendar when the person starts. A 90-day review that nobod
 
 ---
 
-*This is one page from the Onboarding Pack: preboarding, the day one agenda, the first week, the 30-day plan, the probation review and the manager check-ins, with the forms. The full pack is $9 on Ko-fi: https://ko-fi.com/kholoudmokhtar?tab=shop*
+*This is one page from the Onboarding Pack: preboarding, the day one agenda, the first week, the 30-day plan, the probation review and the manager check-ins, with the forms. The full pack is $9: https://ko-fi.com/s/c6f25ee110*
 
 *Free to use and adapt under CC BY 4.0. Credit Kholoud Mokhtar and link back to this repository.*
