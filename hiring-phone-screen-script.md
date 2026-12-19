@@ -94,6 +94,6 @@ Ending early is not rude if you say why and thank them. Twenty honest minutes be
 
 ---
 
-*This is one page from the Hiring Pack: role brief, this script, four interview kits, the scorecard and decision sheet, and the candidate messages. The full pack is $12 on Ko-fi: https://ko-fi.com/kholoudmokhtar?tab=shop*
+*This is one page from the Hiring Pack: role brief, this script, four interview kits, the scorecard and decision sheet, and the candidate messages. The full pack is $12: https://ko-fi.com/s/0850d49280*
 
 *Free to use and adapt under CC BY 4.0. Credit Kholoud Mokhtar and link back to this repository.*
