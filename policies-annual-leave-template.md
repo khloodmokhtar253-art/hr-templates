@@ -97,6 +97,6 @@ Signed: ______________________  Position: ______________  Date: __________
 
 ---
 
-*This is one page from the Core HR Policies Pack: leave, attendance and hours, and performance review policies, with the forms. The full pack is $15 on Ko-fi: https://ko-fi.com/kholoudmokhtar?tab=shop*
+*This is one page from the Core HR Policies Pack: leave, attendance and hours, and performance review policies, with the forms. The full pack is $15: https://ko-fi.com/s/b430a3de81*
 
 *Free to use and adapt under CC BY 4.0. Credit Kholoud Mokhtar and link back to this repository.*
